@@ -1,8 +1,8 @@
 # University Course Registration System
 
-**Course:** CS431 - Database Architecture
-**Instructor:** Tian Zhou
-**Team Members:** Hieu Trung Lam & Bry Pangelinan
+**Course:** CS431 - Database Architecture  
+**Instructor:** Tian Zhou  
+**Team Members:** Hieu Trung Lam & Bry Pangelinan  
 
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
