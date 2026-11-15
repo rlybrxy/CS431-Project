@@ -1,0 +1,17 @@
+# Node.js dependencies
+node_modules/
+
+# Database credentials
+.env
+.env.*
+!.env.example
+
+# JetBrains project settings
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
