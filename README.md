@@ -6,7 +6,14 @@
 
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
-2. 
+2. [Database Requirements](#2-database-requirements)
+3. [Database Structure](#3-database=structure)
+4. [Database Relationships](#4-database-relationships)
+5. [Supported Database Operations](#5-supported-database-operations)
+6. [Project Assumptions](#6-project-assumptions)
+7. [Technology](#7-technology)
+8. [Project Status](#8-project-status)
+9. [Installation and Setup](#9-installation-and-setup)
 
 ## 1. Project Overview
 This project is a university course registration system that is designed to store and manage information about students, course, instructors, course sections, and student registrations. 
