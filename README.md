@@ -2,7 +2,7 @@
 
 **Course:** CS431 - Database Architecture  
 **Instructor:** Tian Zhou  
-**Team Members:** Hieu Trung Lam & Bry Pangelinan  
+**Team Members:** Hieu Trung Lam, Bry Pangelinan, Matthew Cawley  
 
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
