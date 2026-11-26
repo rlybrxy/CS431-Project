@@ -1,0 +1,3 @@
+-- CS431 University Course Registration System
+-- Required Database Queries
+-- Queries will be implemented and tested later.
