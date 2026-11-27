@@ -21,22 +21,60 @@
             <button id="reports">Reports</button>
         </div>
 
-        <!-- 3. Student Management - TO DO -->
+        <!-- 3. Student Management - DONE/styling TO DO -->
         <div class="student-management">
             <h2>Student Management</h2>
-            <!-- Display student info -->
-            <!-- Search for student -->
-            <!-- Add a new student -->
-            <!-- Update student info -->
+            <h3>Search Student</h3>
+            <!-- form used to search for student by their id -->
+            <form id="search-student">
+                <label for="student-id">Student ID:</label>
+                <!-- accepts number Student ID, matches the database name in the table, and
+                 requires an ID before being able to submit the form -->
+                <input type="number" id="student-id" name="StudentID" min="1" required>
+                <button type="submit">Search</button>
+            </form>
+            <!-- displays results using JavaScript -->
+            <div id="student-results"></div>
+            <h3>Add Student</h3>
+            <!-- form used to add a Student ID, First name, last name, email, and major all eveything
+            is required except for major is optional also making sure we stay in positive ID numbers
+            and have the appropriate maximum amount of characters for each -->
+            <form id="add-student">
+                <!-- StudentID -->
+                <label for="add-student-id">Student ID:</label>
+                <input type="number" id="add-student-id" name="StudentID" min="1" required>
+
+                <!-- First name -->
+                <label for="add-student-first-name">First Name:</label>
+                <input type="text" id="add-student-first-name" name="FirstName" maxlength="50" required>
+
+                <!-- Last name -->
+                <label for="add-student-last-name">Last Name:</label>
+                <input type="text" id="add-student-last-name" name="LastName" maxlength="50" required>
+
+                <!-- Email address -->
+                <label for="add-student-email">Email:</label>
+                <input type="email" id="add-student-email" name="Email" maxlength="100" required>
+
+                <!-- Major -->
+                <label for="add-student-major">Major (Optional):</label>
+                <input type="text" id="add-student-major" name="Major" maxlength="80">
+
+                <button type="submit">Add Student</button>
+            </form>
+            <h3>Update Student Information</h3>
+
+            <form id="update-student">
+                <label for="update-student-info">Student ID:</label>
+                <input type="number" id="update-student-info" name="StudentID" min="1" required>
+                <label for="major">New Major</label>
+                <input type="text" id="major" name="Major" maxlength="80">
+                <button type="submit">Update Student</button>
+            </form>
         </div>
 
         <!-- 4. Courses and Registration - TO DO -->
-        <!-- Display available courses and sections -->
-        <!-- Display course name, credits, and section info -->
-        <!-- Select a course section use radio button -->
-        <!-- enter StudentID -->
-        <!-- Register the student for the selected section -->
-        <!-- Prevent Duplicate registrations -->
+
 
         <!-- 5. Reports and database operations TO DO -->
         <!-- 5.1 Retrieve all courses take by student -->
