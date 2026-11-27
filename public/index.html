@@ -73,7 +73,22 @@
             </form>
         </div>
 
-        <!-- 4. Courses and Registration - TO DO -->
+        <!-- 4. Courses and Registration - DONE -->
+        <div class="course-registration">
+            <h2>Courses & Registration</h2>
+            <h3>Available Courses</h3>
+            <div id="course-results"></div>
+            <h3>Register for a Section </h3>
+            <form id="registration-section">
+                <label for="registration-student">Student ID:</label>
+                <input type="number" id="registration-student" name="StudentID" min="1" required>
+                <label for="registration-section-id">Select Section:</label>
+                <select id="registration-section-id" name="SectionID" required>
+                    <option value="">Select Section</option>
+                </select>
+                <button type="submit">Register for Section</button>
+            </form>
+        </div>
 
 
         <!-- 5. Reports and database operations TO DO -->
