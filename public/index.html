@@ -11,19 +11,20 @@
 <body>
     <!-- Main container for the website -->
     <div class="university">
-        <!-- 1. Website heading - DONE -->
+        <!-- 1. Website heading - DONE/ CSS TO DO -->
         <h1>University Course Registration System</h1>
 
-        <!-- 2. Navigation - HTML DONE/JavaScript TO DO -->
+        <!-- 2. Navigation - HTML DONE/JavaScript AND CSS TO DO -->
         <div class="navigation">
             <button id="students">Students</button>
             <button id="registration">Courses & Registration</button>
             <button id="reports">Reports</button>
         </div>
 
-        <!-- 3. Student Management - DONE/styling TO DO -->
+        <!-- 3. Student Management - DONE/CSS, JavaSript and Backend TO DO -->
         <div class="student-management">
             <h2>Student Management</h2>
+            <!-- ----------- -->
             <h3>Search Student</h3>
             <!-- form used to search for student by their id -->
             <form id="search-student">
@@ -35,6 +36,7 @@
             </form>
             <!-- displays results using JavaScript -->
             <div id="student-results"></div>
+            <!-- ----------- -->
             <h3>Add Student</h3>
             <!-- form used to add a Student ID, First name, last name, email, and major all eveything
             is required except for major is optional also making sure we stay in positive ID numbers
@@ -62,23 +64,29 @@
 
                 <button type="submit">Add Student</button>
             </form>
+            <!-- ----------- -->
             <h3>Update Student Information</h3>
-
+                <!-- form used to update the students info, requires the Student ID, make sure its a valid ID
+                currently only have the major for now will add more later. -->
             <form id="update-student">
                 <label for="update-student-info">Student ID:</label>
                 <input type="number" id="update-student-info" name="StudentID" min="1" required>
                 <label for="major">New Major</label>
-                <input type="text" id="major" name="Major" maxlength="80">
+                <input type="text" id="major" name="Major" maxlength="80" required>
                 <button type="submit">Update Student</button>
             </form>
         </div>
 
-        <!-- 4. Courses and Registration - DONE -->
+        <!-- 4. Courses and Registration - DONE/CSS, JavaScript, and Backend TO DO -->
         <div class="course-registration">
             <h2>Courses & Registration</h2>
+            <!-- ----------- -->
             <h3>Available Courses</h3>
+            <!-- shows availablke courses and their sections -->
             <div id="course-results"></div>
+            <!-- ----------- -->
             <h3>Register for a Section </h3>
+            <!-- form used to register for a section, uses the student ID requires its valid -->
             <form id="registration-section">
                 <label for="registration-student">Student ID:</label>
                 <input type="number" id="registration-student" name="StudentID" min="1" required>
@@ -91,13 +99,50 @@
         </div>
 
 
-        <!-- 5. Reports and database operations TO DO -->
-        <!-- 5.1 Retrieve all courses take by student -->
-        <!-- 5.2 Retrieve all students in a course section -->
-        <!-- 5.3 Retrieve all sections taught by an instructor -->
-        <!-- 5.4 Record or Update a students final grade -->
+        <!-- 5. Reports and database operations DONE/ CSS, JavaScript, and Backend TO DO -->
+        <div class="report">
+            <h2>Reports</h2>
+            <!-- ----------- -->
+            <h3>Courses Taken By Student</h3>
+            <!-- form used to show what classes a student has taken, requires the Student ID is valid. -->
+            <form id="student-course-report">
+                <label for="student-report">Student ID:</label>
+                <input type="number" id="student-report" name="StudentID" min="1" required>
+                <button type="submit">Student Report</button>
+            </form>
+            <!-- shows the results -->
+            <div id="student-report-results"></div>
+            <!-- ----------- -->
+            <h3>Students Enrolled In a Section</h3>
+            <!-- form used to find the students in a specific course -->
+            <form id="course-section-report">
+                <label for="section-report">Section ID:</label>
+                <input type="number" id="section-report" name="SectionID" min="1" required>
+                <button type="submit">Section Report</button>
+            </form>
+            <!-- shows the results -->
+            <div id="section-report-results"></div>
+            <!-- ----------- -->
+            <h3>Sections Taught by Instructor</h3>
+            <form id="section-instructor-report">
+                <label for="section-instructor">Instructor ID:</label>
+                <input type="number" id="section-instructor" name="InstructorID" min="1" required>
+                <button type="submit">Instructor Report</button>
+            </form>
+            <div id="section-instructor-results"></div>
+            <!-- ----------- -->
+            <h3>Record or Update Final Grade</h3>
+            <form id="final-grade-report">
+                <label for="final-grade-registration">Registration ID:</label>
+                <input type="number" id="final-grade-registration" name="RegistrationID" min="1" required>
+                <label for="final-grade">Final Grade:</label>
+                <input type="text" id="final-grade" name="FinalGrade" maxlength="2" required>
+                <button type="submit">Update Final Grade</button>
+            </form>
+            <div id="final-grade-results"></div>
+        </div>
 
-        <!-- 6. Validation and Messages TO DO -->
+        <!-- 6. Validation and Messages CSS, JavaScript, and BackendTO DO -->
         <!-- Display success message -->
         <!-- Display error message -->
         <!-- Check required input fields -->
