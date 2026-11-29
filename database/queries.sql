@@ -72,3 +72,5 @@ SELECT
   FinalGrade
 FROM REGISTRATION
 WHERE RegistrationID = 3004;
+
+-- All 4 required tests completed
