@@ -102,7 +102,7 @@ The application also supports input validation, error handling, duplicate regist
 ## 9. Installation and Setup
 The project source code is available through GitHub repository. The project can be cloned and opened in any compatible code editor. 
 
-### Prerequisies
+### Prerequisites
 - Node.js
 - npm
 - MySQL Server
@@ -115,9 +115,9 @@ The project source code is available through GitHub repository. The project can 
 3. Execute `database/schema.sql` to create the database and its tables.
 4. Execute `database/sample_data.sql` to populate the database with sample data.
 
-### Database configuration 
+### Database Configuration 
 1. Navigate to the `server ` directory.
-2. create a new `.env` file using the provided `.env.example` file as a template.
+2. Create a new `.env` file using the provided `.env.example` file as a template.
 3. Update the database credentials to match your local MySQL configuration.
 
 ### Running the Application
