@@ -29,7 +29,7 @@ CREATE TABLE SECTION(
                         FOREIGN KEY (InstructorID) REFERENCES INSTRUCTOR(InstructorID)
 );
 CREATE TABLE REGISTRATION(
-                             RegistrationID INT PRIMARY KEY,
+                             RegistrationID INT AUTO_INCREMENT PRIMARY KEY,
                              StudentID INT NOT NULL,
                              SectionID INT NOT NULL,
                              RegistrationDate DATE NOT NULL,
