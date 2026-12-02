@@ -9,8 +9,8 @@ searchForm.addEventListener("submit", async (event) => {
     const response = await fetch("/api/students/" + studID);
     const data = await response.json();
     if (response.ok) {
-        search_res.textContent = "Student ID: " + data.StudentID + " | First Name: " + data.FirstName +
-            " | Last Name: " + data.LastName + " | Email: " + data.Email + " | Major: " + data.Major;
+        search_res.textContent = "Student ID: " + data.StudentID + "\n" +  "First Name: " + data.FirstName + "\n" +
+            "Last Name: " + data.LastName + "\n" + "Email: " + data.Email + "\n" + "Major: " + data.Major + "\n\n";
     }
     else {
         search_res.textContent = "Student not Found";
