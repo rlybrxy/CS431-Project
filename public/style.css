@@ -1,0 +1,116 @@
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: "Arial",sans-serif ;
+    color: black;
+}
+/* Website Title */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+/* Navigation Layout */
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+/* Navigation Buttons */
+.navigation button {
+    background-color: rgb(230, 230, 230);
+    color: black;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+h2{
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+/* Student Management layout */
+.student-cards{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding:20px;
+}
+/* individual card */
+.card{
+    background-color: rgb(248, 248, 248);
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    box-sizing: border-box;
+}
+
+.card h3{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+/* card forms */
+.card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* card input */
+.card input, .card select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+/* card Buttons */
+.card button{
+    background-color: rgb(230, 230, 230);
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    align-self: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Courses & Reports layout*/
+.course-cards{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding:20px;
+}
+#course-results{
+    white-space: pre-line;
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* Report */
+.report-cards{
+    display: grid;
+    grid-template-columns: 300px 300px;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding: 20px;
+}
+#student-results,
+#student-report-results,
+#section-report-results,
+#section-instructor-results,
+#final-grade-results{
+    white-space: pre-line;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 15px;
+    overflow-wrap: break-word;
+}
