@@ -7,7 +7,7 @@
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
 2. [Database Requirements](#2-database-requirements)
-3. [Database Structure](#3-database=structure)
+3. [Database Structure](#3-database-structure)
 4. [Database Relationships](#4-database-relationships)
 5. [Supported Database Operations](#5-supported-database-operations)
 6. [Project Assumptions](#6-project-assumptions)
@@ -20,7 +20,7 @@ This project is a university course registration system that is designed to stor
 
 The system allows students to register for course sections and records which instructor teaches each section along with the final grade received by each student. 
 
-The database design was developed as part of the CS431 Database ER Design assignment and will be used as the foundation for a web application.
+The database design was developed as part of the CS431 Database ER Design assignment and serves as the foundation for the completed web application.
 
 ## 2. Database Requirements
 The database is designed to support the following requirements: 
@@ -34,7 +34,7 @@ The database is designed to support the following requirements:
 - Allow the final grade to remain blank until they are assigned
 
 ## 3. Database Structure
-The database will consist of 5 main tables:
+The database consist of 5 main tables:
 ### STUDENT
 Stores information about the students such as their unique student ID, name, email, and major.
 
@@ -75,7 +75,7 @@ The system is designed to support the following operations:
 - The system does not include prerequisites, waitlists, or course capacity limits.
 
 ## 7. Technology
-The web application is planned to use: 
+The web application was developed using the following technologies: 
 - HTML
 - CSS
 - JavaScript
@@ -86,10 +86,12 @@ The web application is planned to use:
 **Currently in progress**
 The database design and relational schema have been completed as part of the previous ER design assignment.
 
-The web application will be developed using the existing database design.
+The web application has been developed using the existing database design and successfully integrated with MySQL. 
+
+All 4 required database operations have been implemented and tested, along with student creation, course registration, and duplicate registration prevention.
 
 ## 9. Installation and Setup
 The project source code is available through GitHub repository.
 The project can be cloned and opened in any compatible code editor.
 The project uses HTML, CSS, JavaScript, Node.js, and MySQL and is not dependent on a specific development environment. 
-The application is currently in development. 
+The application is fully implemented and can be run locally after configuring the MySQL database and installing the required Node.js dependencies. 
