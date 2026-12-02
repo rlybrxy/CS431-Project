@@ -32,9 +32,11 @@ The database is designed to support the following requirements:
 - Store the registration date and final grade for each registration.
 - Prevent students from registering for the same section more than once.
 - Allow the final grade to remain blank until they are assigned
+- Automatically generate a unique registration ID for each new registration.
+- Validate user input and prevent invalid or duplicate database records.
 
 ## 3. Database Structure
-The database consist of 5 main tables:
+The database consists of 5 main tables:
 ### STUDENT
 Stores information about the students such as their unique student ID, name, email, and major.
 
@@ -48,7 +50,7 @@ Stores information about instructors such as their unique instructor ID, name, a
 Stores information about course sections such as the section ID, section number, semester, year, associated courses. and assigned instructor.
 
 ### REGISTRATION
-Stores student registration for course sections such as the student ID, section ID, registration date, and final grade.
+Stores student registrations for course sections such as the automatically generated registration ID, student ID, section ID, registration date, and final grade.
 
 ## 4. Database Relationships
 The database includes the following relationships:
@@ -60,11 +62,16 @@ The database includes the following relationships:
 Primary keys and foreign keys are used to maintain referential integrity between tables.
 
 ## 5. Supported Database Operations
-The system is designed to support the following operations:
+The system supports the following operations:
+- Search for a specific student by their student ID.
+- Add new students to the database.
+- Update existing student information.
+- View available courses and course sections.
+- Register students for course sections.
 - Retrieve all courses taken by a specific student.
 - Retrieve all students registered in a specific course section.
 - Retrieve all sections taught by a specific instructor.
-- Record or update a student's final grade for a course section.
+- Record or Update a student's final grade for a course section using GROUP BY and COUNT.
 
 ## 6. Project Assumptions
 - Each course section has a unique section ID independent of its course ID.
@@ -83,15 +90,42 @@ The web application was developed using the following technologies:
 - MySQL
 
 ## 8. Project Status
-**Currently in progress**
+**Complete**
 The database design and relational schema have been completed as part of the previous ER design assignment.
 
-The web application has been developed using the existing database design and successfully integrated with MySQL. 
+The web application has been developed using the existing database design and successfully integrated with MySQL.
 
-All 4 required database operations have been implemented and tested, along with student creation, course registration, and duplicate registration prevention.
+All required database operations have been implemented and tested, including student creation, student information updates, course registration, final grade updates, and the enrollment summary report.
+
+The application also supports input validation, error handling, duplicate registration prevention, and the ability to cancel unfinished forms. 
 
 ## 9. Installation and Setup
-The project source code is available through GitHub repository.
-The project can be cloned and opened in any compatible code editor.
-The project uses HTML, CSS, JavaScript, Node.js, and MySQL and is not dependent on a specific development environment. 
-The application is fully implemented and can be run locally after configuring the MySQL database and installing the required Node.js dependencies. 
+The project source code is available through GitHub repository. The project can be cloned and opened in any compatible code editor. 
+
+### Prerequisies
+- Node.js
+- npm
+- MySQL Server
+- MySQL Workbench or another MySQL client
+- A modern web browser
+
+### Database Setup
+1. Clone the GitHub repository.
+2. Open MySQL Workbench and connect to your local MySQL server.
+3. Execute `database/schema.sql` to create the database and its tables.
+4. Execute `database/sample_data.sql` to populate the database with sample data.
+
+### Database configuration 
+1. Navigate to the `server ` directory.
+2. create a new `.env` file using the provided `.env.example` file as a template.
+3. Update the database credentials to match your local MySQL configuration.
+
+### Running the Application
+Open a terminal in the project directory and execute the following commands:
+
+```bash
+cd server
+npm install
+npm start
+```
+Once the server is running, open the application in a web browser using the local URL displayed in the terminal.
