@@ -13,7 +13,7 @@ searchForm.addEventListener("submit", async (event) => {
             "Last Name: " + data.LastName + "\n" + "Email: " + data.Email + "\n" + "Major: " + data.Major + "\n\n";
     }
     else {
-        search_res.textContent = "Student not Found";
+        search_res.textContent = data.error || "Student not Found";
     }
 });
 
@@ -45,7 +45,8 @@ addForm.addEventListener("submit", async (event) => {
         alert("Student Added Successfully");
     }
     else {
-        alert("Failed To Add Student");
+        const data = await response.json();
+        alert(data.error || "Failed To Add Student");
     }
 });
 
@@ -72,7 +73,8 @@ updateForm.addEventListener("submit", async (event) => {
         alert("Student Update Successfully");
     }
     else {
-        alert("Failed To Update");
+        const data = await response.json();
+        alert(data.error || "Failed To Update");
     }
 });
 
@@ -93,7 +95,7 @@ async function Courses() {
                 "Credits: " + c_credit + "\n\n"});
     }
     else {
-        alert("Failed To Load Courses");
+        alert(data.error || "Failed To Load Courses");
     }
 }
 Courses();
@@ -114,7 +116,7 @@ async function Sections() {
         });
     }
     else {
-        alert("Failed To Load Sections");
+        alert(data.error || "Failed To Load Sections");
     }
 }
 Sections();
@@ -137,7 +139,8 @@ registerForm.addEventListener("submit", async (event) => {
         alert("Student Registered Successfully");
     }
     else {
-        alert("Failed To Register Student");
+        const data = await response.json();
+        alert(data.error || "Failed To Register Student");
     }
 });
 
@@ -157,7 +160,8 @@ student_report_form.addEventListener("submit", async (event) => {
             alert("No courses found for student");
         }
         data.forEach((course) => {
-            student_report_res.textContent += "Student ID: " + course.StudentID + "\n" +
+            student_report_res.textContent += "Registration ID: " + course.RegistrationID + "\n" +
+                "Student ID: " + course.StudentID + "\n" +
                 "First Name: " + course.FirstName + "\n" + "Last Name: " + course.LastName + "\n" +
                 "Course ID: " + course.CourseID + "\n" + "Course Name: " + course.CourseName + "\n" +
                 "Credits: " +  course.Credits + "\n" + "Section ID: " + course.SectionID + "\n" +
@@ -167,7 +171,7 @@ student_report_form.addEventListener("submit", async (event) => {
         });
     }
     else {
-        alert("Failed To Load Student Report");
+        alert(data.error || "Failed To Load Student Report");
     }
 });
 
@@ -186,7 +190,8 @@ section_report_form.addEventListener("submit", async (event) => {
             alert("No students enrolled in this section");
         }
         data.forEach((student) => {
-            section_report_res.textContent += "Section ID: " + student.SectionID + "\n" +
+            section_report_res.textContent += "Registration ID: " + student.RegistrationID + "\n" +
+                "Section ID: " + student.SectionID + "\n" +
                 "Course ID: " + student.CourseID + "\n" + "Course Name: " + student.CourseName + "\n" +
                 "Student ID: " + student.StudentID + "\n" + "First Name: " + student.FirstName + "\n" +
                 "Last Name: " + student.LastName + "\n" + "Email: " + student.Email + "\n" +
@@ -195,7 +200,7 @@ section_report_form.addEventListener("submit", async (event) => {
         });
     }
     else {
-        alert("Failed To Load Section Report");
+        alert(data.error || "Failed To Load Section Report");
     }
 });
 
@@ -223,7 +228,7 @@ instructor_report_form.addEventListener("submit", async (event) => {
         });
     }
     else {
-        alert("Failed To Load Instructor Report");
+        alert(data.error || "Failed To Load Instructor Report");
     }
 });
 
@@ -246,7 +251,8 @@ grade_form.addEventListener("submit", async (event) => {
         alert("Final Grade Updated Successfully");
     }
     else {
-        alert("Failed To Update Final Grade");
+        const data = await response.json();
+        alert(data.error ||"Failed To Update Final Grade");
     }
 });
 
@@ -271,7 +277,7 @@ enrollment_button.addEventListener("click", async () => {
 
     }
     else {
-        alert("Failed To Load Enrollment Report");
+        alert(data.error || "Failed To Load Enrollment Report");
     }
 })
 

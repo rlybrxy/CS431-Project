@@ -4,6 +4,7 @@
 
 -- Query 1. Retrieve all courses taken by specific student
 SELECT
+  R.RegistrationID,
   S.StudentID,
   S.FirstName,
   S.LastName,
@@ -25,6 +26,7 @@ WHERE S.StudentID = 1003;
 
 -- Query 2. Retrieve all students registered in specific section
 SELECT
+  R.RegistrationID,
   SE.SectionID,
   C.CourseID,
   C.CourseName,

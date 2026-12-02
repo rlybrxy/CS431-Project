@@ -137,7 +137,7 @@ app.patch('/api/registrations/:registrationId/grade', asyncRoute(async (req, res
 app.get('/api/reports/student/:studentId', asyncRoute(async (req, res) => {
   const studentId = requiredNumber(req.params.studentId, 'StudentID');
   const [rows] = await pool.execute(`
-    SELECT S.StudentID, S.FirstName, S.LastName, C.CourseID, C.CourseName, C.Credits,
+    SELECT R.RegistrationID, S.StudentID, S.FirstName, S.LastName, C.CourseID, C.CourseName, C.Credits,
            SE.SectionID, SE.SectionNumber, SE.Semester, SE.Year, R.RegistrationDate, R.FinalGrade
     FROM STUDENT S
     JOIN REGISTRATION R ON S.StudentID = R.StudentID
@@ -152,7 +152,7 @@ app.get('/api/reports/student/:studentId', asyncRoute(async (req, res) => {
 app.get('/api/reports/section/:sectionId', asyncRoute(async (req, res) => {
   const sectionId = requiredNumber(req.params.sectionId, 'SectionID');
   const [rows] = await pool.execute(`
-    SELECT SE.SectionID, C.CourseID, C.CourseName, S.StudentID, S.FirstName, S.LastName,
+    SELECT R.RegistrationID, SE.SectionID, C.CourseID, C.CourseName, S.StudentID, S.FirstName, S.LastName,
            S.Email, R.RegistrationDate, R.FinalGrade
     FROM SECTION SE
     JOIN COURSE C ON SE.CourseID = C.CourseID
