@@ -250,6 +250,31 @@ grade_form.addEventListener("submit", async (event) => {
     }
 });
 
+//E. Enrollment Summary Report
+const enrollment_button = document.getElementById("enrollment-summary");
+const res_enrollment = document.getElementById("enrollment-results");
+
+enrollment_button.addEventListener("click", async () => {
+    const response = await fetch("/api/sections");
+    const data = await response.json();
+    if (response.ok) {
+        res_enrollment.textContent = "";
+        if(data.length === 0) {
+            alert("No Sections Found");
+        }
+        data.forEach((section) => {
+            res_enrollment.textContent += "Section ID: " + section.SectionID + "\n" +
+                "Course ID: " + section.CourseID + "\n" + "Course Name: " + section.CourseName + "\n" +
+                "Section Number: " + section.SectionNumber + "\n" + "Semester: " + section.Semester + "\n" +
+                "Year: " + section.Year + "\n" + "Total Students Enrolled: " + section.Enrolled + "\n\n";
+        })
+
+    }
+    else {
+        alert("Failed To Load Enrollment Report");
+    }
+})
+
 //A. Navigation
 const student_button = document.getElementById("students");
 const registration_button = document.getElementById("registration");

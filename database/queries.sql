@@ -73,4 +73,26 @@ SELECT
 FROM REGISTRATION
 WHERE RegistrationID = 3004;
 
--- All 4 required tests completed
+-- Query 5. Retrieve total students enrollment for each course --
+SELECT
+    SE.SectionID,
+    C.CourseID,
+    C.CourseName,
+    SE.SectionNumber,
+    SE.Semester,
+    SE.`Year`,
+    COUNT(R.RegistrationID) AS Enrolled
+FROM SECTION SE
+JOIN COURSE C
+    ON SE.CourseID = C.CourseID
+LEFT JOIN REGISTRATION R
+    ON SE.SectionID = R.SectionID
+GROUP BY
+    SE.SectionID,
+    C.CourseID,
+    C.CourseName,
+    SE.SectionNumber,
+    SE.Semester,
+    SE.`Year`;
+
+-- All 5 required tests completed

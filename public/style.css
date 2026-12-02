@@ -107,7 +107,8 @@ h2{
 #student-report-results,
 #section-report-results,
 #section-instructor-results,
-#final-grade-results{
+#final-grade-results,
+#enrollment-results{
     white-space: pre-line;
     font-size: 14px;
     line-height: 1.5;
